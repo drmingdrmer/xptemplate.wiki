@@ -9,43 +9,43 @@ First of all, Enter VIM.
 
         :set compatible?
 
-Make sure you get *"nocompatible"*. Or you need the following statement in you .vimrc:
+    Make sure you get *"nocompatible"*. Or you need the following statement in you .vimrc:
 
-    set nocompatible
+        set nocompatible
 
 * Check setting "filetype". In VIM, type:
 
         :filetype
 
-Make sure you get *"filetype detection:ON  plugin:ON ..."*. Or you need the following statement in you .vimrc:
+    Make sure you get *"filetype detection:ON  plugin:ON ..."*. Or you need the following statement in you .vimrc:
 
-    filetype plugin  on
+        filetype plugin  on
 
 
 * Check if XPTemplate has been rightly loaded. In VIM, type:
 
         :scriptnames
 
-You will get a list of scripts loaded. There should be some files of name started with "xpt", like this:
+    You will get a list of scripts loaded. There should be some files of name started with "xpt", like this:
 
-    97: /data/.../dist/plugin/xptemplate.vim
-    98: /data/.../dist/plugin/xptemplate.conf.vim
-    99: /data/.../dist/plugin/xptemplate.util.vim
-
-
-If not, you should check if you have XPT installed correctly.
-
-You *will* find some files of name "xpt.." in the ~/.vim/ folder(Unix-like OS) or in $VIMH/vimfiles/ folder(Windows). Like this:
-
-    |-- plugin
-    ...
-    |   |-- xpopup.vim
-    |   |-- xpreplace.vim
-    |   |-- xptemplate.conf.vim
-    ...
+        97: /data/.../dist/plugin/xptemplate.vim
+        98: /data/.../dist/plugin/xptemplate.conf.vim
+        99: /data/.../dist/plugin/xptemplate.util.vim
 
 
-Reference:
+    If not, you should check if you have XPT installed correctly.
+
+    You *will* find some files of name "xpt.." in the ~/.vim/ folder(Unix-like OS) or in $VIMH/vimfiles/ folder(Windows). Like this:
+
+        |-- plugin
+        ...
+        |   |-- xpopup.vim
+        |   |-- xpreplace.vim
+        |   |-- xptemplate.conf.vim
+        ...
+
+
+### Reference:
 
     :help 'runtimepath'
 
@@ -54,19 +54,19 @@ Reference:
 
         :imap <C-\>
 
-You will get something like this:
+    You will get something like this:
 
-    i  <C-\>       * <C-R>=XPTemplateStart(0,{'k':'<C-\++'})<CR>
+        i  <C-\>       * <C-R>=XPTemplateStart(0,{'k':'<C-\++'})<CR>
 
-This means your XPT should work well. Or check other of your plugins to see if there is a key-binding conflict. And you can solve it by adding the following statement into you .vimrc file to change XPT key-binding:
+    This means your XPT should work well. Or check other of your plugins to see if there is a key-binding conflict. And you can solve it by adding the following statement into you .vimrc file to change XPT key-binding:
 
-    let g:xptemplate_key = '<Tab>'
+        let g:xptemplate_key = '<Tab>'
 
 * Now type in *insert-mode*:
 
         Date<C-\>
 
-You will get current date.
+    You will get current date.
 
 
 ## What else does xptemlate need to work
