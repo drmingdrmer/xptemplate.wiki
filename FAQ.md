@@ -7,35 +7,35 @@ First of all, Enter VIM.
 
 * Check setting "compatible". In VIM, type:
 
-    :set compatible?
+        :set compatible?
 
 Make sure you get *"nocompatible"*. Or you need the following statement in you .vimrc:
 
     set nocompatible
 
- * Check setting "filetype". In VIM, type:
+* Check setting "filetype". In VIM, type:
 
-    :filetype
+        :filetype
 
 Make sure you get *"filetype detection:ON  plugin:ON ..."*. Or you need the following statement in you .vimrc:
 
     filetype plugin  on
 
 
- * Check if XPTemplate has been rightly loaded. In VIM, type:
+* Check if XPTemplate has been rightly loaded. In VIM, type:
 
-    :scriptnames
+        :scriptnames
 
- You will get a list of scripts loaded. There should be some files of name started with "xpt", like this:
+You will get a list of scripts loaded. There should be some files of name started with "xpt", like this:
 
     97: /data/.../dist/plugin/xptemplate.vim
     98: /data/.../dist/plugin/xptemplate.conf.vim
     99: /data/.../dist/plugin/xptemplate.util.vim
 
 
- If not, you should check if you have XPT installed correctly.
+If not, you should check if you have XPT installed correctly.
 
- You *will* find some files of name "xpt.." in the ~/.vim/ folder(Unix-like OS) or in $VIMH/vimfiles/ folder(Windows). Like this:
+You *will* find some files of name "xpt.." in the ~/.vim/ folder(Unix-like OS) or in $VIMH/vimfiles/ folder(Windows). Like this:
 
     |-- plugin
     ...
@@ -45,28 +45,28 @@ Make sure you get *"filetype detection:ON  plugin:ON ..."*. Or you need the foll
     ...
 
 
- Reference:
+Reference:
 
     :help 'runtimepath'
 
 
- * Check key binding. Make sure you have a clear environment. In another word, nothing like *"let g:xpt..."* in you .vimrc file. In VIM, type:
+* Check key binding. Make sure you have a clear environment. In another word, nothing like *"let g:xpt..."* in you .vimrc file. In VIM, type:
 
-    :imap <C-\>
+        :imap <C-\>
 
- You will get something like this:
+You will get something like this:
 
     i  <C-\>       * <C-R>=XPTemplateStart(0,{'k':'<C-\++'})<CR>
 
- This means your XPT should work well. Or check other of your plugins to see if there is a key-binding conflict. And you can solve it by adding the following statement into you .vimrc file to change XPT key-binding:
+This means your XPT should work well. Or check other of your plugins to see if there is a key-binding conflict. And you can solve it by adding the following statement into you .vimrc file to change XPT key-binding:
 
     let g:xptemplate_key = '<Tab>'
 
- * Now type in *insert-mode*:
+* Now type in *insert-mode*:
 
-    Date<C-\>
+        Date<C-\>
 
- You will get current date.
+You will get current date.
 
 
 ## What else does xptemlate need to work
@@ -93,7 +93,7 @@ Copy all folders in to your ~/.vim folder(on unix-like OS)
 
 Spaces inside auto-completed brackets are controlled by XPT variable $SParg.
 
- The Simplest way to disable spaces globally is to add following statements to .vimrc:
+The Simplest way to disable spaces globally is to add following statements to .vimrc:
 
     let g:xptemplate_vars = "SParg="
 
@@ -251,20 +251,20 @@ Example personal-snippet-folder:
 
 ***How***:
 
-  * To create new snippet: Create *c_new.xpt.vim*. Fill it with new snippets.
+* To create new snippet: Create *c_new.xpt.vim*. Fill it with new snippets.
 
-  * To override existing ones, Create *c_ext.xpte.vim* with *higher priority*. Put modified snippets into this file. For example an extended "*for*" snippet looks like:
+* To override existing ones, Create *c_ext.xpte.vim* with *higher priority*. Put modified snippets into this file. For example an extended "*for*" snippet looks like:
 
-    XPTemplate priority=lang-1
-    XPTinclude
-          \ _common/common
+        XPTemplate priority=lang-1
+        XPTinclude
+              \ _common/common
 
-    XPT for " tips
-    for (
-        `i^ = 0;
-        `i^ < `len^;
-        ++`i
-    )
+        XPT for " tips
+        for (
+            `i^ = 0;
+            `i^ < `len^;
+            ++`i
+        )
 
 
 The header line declares a higher priority than named priority "*lang*"( lower number means higher priority ):
