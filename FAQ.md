@@ -5,11 +5,11 @@ If you have problems using XPT, this is a little guide to find out what's going 
 
 First of all, Enter VIM.
 
- * Check setting "compatible". In VIM, type:
+* Check setting "compatible". In VIM, type:
 
     :set compatible?
 
- Make sure you get *"nocompatible"*. Or you need the following statement in you .vimrc:
+Make sure you get *"nocompatible"*. Or you need the following statement in you .vimrc:
 
     set nocompatible
 
@@ -17,7 +17,7 @@ First of all, Enter VIM.
 
     :filetype
 
- Make sure you get *"filetype detection:ON  plugin:ON ..."*. Or you need the following statement in you .vimrc:
+Make sure you get *"filetype detection:ON  plugin:ON ..."*. Or you need the following statement in you .vimrc:
 
     filetype plugin  on
 
