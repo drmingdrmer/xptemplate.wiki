@@ -71,7 +71,9 @@ First of all, Enter VIM.
 ## What else does xptemlate need to work
 
 Nothing!
+
 XPT is implemented purely with VIM script. Nothing else(like python) is needed but a single VIM 7.2.
+
 XPT works also in VIM 7.0 too. But it's no as good as in VIM 7.2.
 
 
