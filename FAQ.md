@@ -45,10 +45,9 @@ First of all, Enter VIM.
         ...
 
 
-### Reference:
+    Reference:
 
-    :help 'runtimepath'
-
+        :help 'runtimepath'
 
 * Check key binding. Make sure you have a clear environment. In another word, nothing like *"let g:xpt..."* in you .vimrc file. In VIM, type:
 
@@ -72,9 +71,7 @@ First of all, Enter VIM.
 ## What else does xptemlate need to work
 
 Nothing!
-
 XPT is implemented purely with VIM script. Nothing else(like python) is needed but a single VIM 7.2.
-
 XPT works also in VIM 7.0 too. But it's no as good as in VIM 7.2.
 
 
