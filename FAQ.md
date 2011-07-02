@@ -3,7 +3,7 @@
 
 
 
-== Trouble Shooting. Why not work? ==
+## Trouble Shooting. Why not work?
 
 If you have problems using XPT, this is a little guide to find out what's going wrong.
 
@@ -64,7 +64,7 @@ First of all, Enter VIM.
  You will get current date.
 
 
-== What else does xptemlate need to work ==
+## What else does xptemlate need to work
 
 Nothing!
 
@@ -73,18 +73,18 @@ XPT is implemented purely with VIM script. Nothing else(like python) is needed b
 XPT works also in VIM 7.0 too. But it's no as good as in VIM 7.2.
 
 
-== How to install ==
+## How to install
 
 Copy all folders in to your ~/.vim folder(on unix-like OS)
 
 
-== How to reload snippets, after I changes snippet definition files(*.xpt.vim)? ==
+## How to reload snippets, after I changes snippet definition files(*.xpt.vim)?
 
     :XPTreload
 
 
 
-== Do NOT like spaces in auto-completed brackets/braces ==
+## Do NOT like spaces in auto-completed brackets/braces
 
 Spaces inside auto-completed brackets are controlled by XPT variable $SParg.
 
@@ -94,7 +94,7 @@ Spaces inside auto-completed brackets are controlled by XPT variable $SParg.
 
 With this setting, "(" results in "()" but not "(  )" by default.
 
-== I need spaces in brackets/braces only for this language, not that ==
+## I need spaces in brackets/braces only for this language, not that
 
 Assume you do need spaces in brackets for java( that you want "()" but not "(  )").
 
@@ -106,7 +106,7 @@ Add add following contents to this file:
     XPTvar $SParg   ''
 
 
-== I need only XPT to auto-complete "(","[" but not "{" ==
+## I need only XPT to auto-complete "(","[" but not "{"
 
 Add this to .vimrc:
     let g:xptemplate_brace_complete = '(['
@@ -117,7 +117,7 @@ Or you may just want to disable brackets complete:
 
 
 
-== Adjust space and line-break ==
+## Adjust space and line-break
 
 Normally spaces and line-breaks are defined with *variable*.
 Instead of rewrite snippet in your own coding style, modifying some *variable* values is the easiest way to adjust spaces and line-breaks.
@@ -143,7 +143,7 @@ Just add two variables into your *.vimrc* file:
 
 
 
-== Supertab support ==
+## Supertab support
 
 You have also supertab installed? This is the way to try XPT first and then supertab commpletionn( You have to be smart enough to figure out where to put these configure codes. But actually ~/.vimrc is a good place. ):
     " avoid key conflict
@@ -163,7 +163,7 @@ You have also supertab installed? This is the way to try XPT first and then supe
 
 
 
-== With popup menu opened, `<TAB>` doesn't trigger Snippe ==
+## With popup menu opened, `<TAB>` doesn't trigger Snippe
 
 By default if popup menu is opened and `<TAB>` is used as trigger key, a `<TAB>` key press does not  trigger a snippet, according to convention in many other application user use `<TAB>`.
 
@@ -180,7 +180,7 @@ This fix issue that some plugin like AutoComplPop opens popup menu automatically
 
 
 
-== Set up personal info. XPT complains: "author is not set .." ==
+## Set up personal info. XPT complains: "author is not set .."
 
 You can set up your name and email for just one time, and use them everywhere, like that in a document comment block the name of the author(you) will be filled in.
 
@@ -194,7 +194,7 @@ Thus "filehead" snippet of C language should result in:
     ...
 
 
-== To browse snippets: Pop up menu, Drop down list ==
+## To browse snippets: Pop up menu, Drop down list
 
 By default, if you want to see what snippet defined starting with "i", Press:
     i<C-r><C-\>
@@ -204,7 +204,7 @@ See also: help doc topic
     :help g:xptemplate_key_force_pum
 
 
-== Extend XPTemplate. Write new snippets ==
+## Extend XPTemplate. Write new snippets
 
 First, do *NOT* touch any of the snippets supplied by XPTemplate.
 
