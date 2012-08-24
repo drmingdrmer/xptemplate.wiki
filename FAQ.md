@@ -1,4 +1,3 @@
-
 ## Trouble Shooting. Why not work?
 
 If you have problems using XPT, this is a little guide to find out what's going wrongly.
@@ -152,7 +151,7 @@ If you want to remove space after "for" and create a line-break before "{":
 
 Just add two variables into your *.vimrc* file:
 
-    let g:xptemplate_vars = "BRloop=\n&SPcmd="
+    let g:xptemplate_vars = "BRloop=\n"
 
 
 
